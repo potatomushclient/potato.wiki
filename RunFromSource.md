@@ -26,8 +26,12 @@ Check out the potato.vfs folder from GIT. If you're using a command-line GIT cli
 ```
 git clone https://github.com/talvo/potato.git potato
 ```
+You'll need to perform a second GIT clone to get the helpfiles:
+```
+git clone https://github.com/talvo/potato.wiki.git potato/potato.vfs/lib/help
+```
 
-Install [Tcl](GettingTcl), and then double-click the file "main.tcl" to run.
+Install [Tcl](GettingTcl) if you haven't already done so, and then double-click the file "main.tcl" to run.
 
 ## Linux and MacOS X ##
 ### Source ###
@@ -52,8 +56,11 @@ Check out the potato.vfs folder from GIT:
 ```
 git clone https://github.com/talvo/potato.git potato
 ```
-
-Then, to launch Potato, use
+You'll need to perform a second GIT clone to get the helpfiles:
+```
+git clone https://github.com/talvo/potato.wiki.git potato/potato.vfs/lib/help
+```
+Then, to launch Potato, `cd` into potato/potato.vfs and use
 ```
 ./main.tcl
 ```
