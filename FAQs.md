@@ -16,7 +16,7 @@ Please [file a ticket](https://github.com/talvo/potato/issues) on the online Iss
 
 ## Will you ever add _`<`desired feature`>`_? ##
 
-Maybe! Feel free to [discuss it](ContactMe.md) with me and/or put up a [ticket](https://github.com/talvo/potato/issues).
+Maybe! Feel free to [discuss it](ContactMe) with me and/or put up a [ticket](https://github.com/talvo/potato/issues).
 
 ## Potato is awesome! And free! Can I contribute in some way? ##
 
@@ -26,7 +26,7 @@ _Note:_ Unfortunately, I'm no longer able to accept your first-born son. There's
 
 ## Can I do any scripting in Potato? ##
 
-Yes! Some scripting can be achieved via the [/commands](SlashCommands.md); anything more complex can be done with custom Tcl code. If there's something you'd like to do but you're not sure how, [let me know](ContactMe.md) and I'll help if I can. However, I do have limited time, so can't always promise to do giant custom scripts just for you. No harm in asking, though.
+Yes! Some scripting can be achieved via the [/commands](SlashCommands); anything more complex can be done with custom Tcl code. If there's something you'd like to do but you're not sure how, [let me know](ContactMe) and I'll help if I can. However, I do have limited time, so can't always promise to do giant custom scripts just for you. No harm in asking, though.
 
 ## If it's called _Potato_, why is the logo a peanut? ##
 
@@ -34,7 +34,7 @@ Don't be absurd; everyone knows peanuts wear top hats and monocles, not baseball
 
 ## Why should I use _Potato_ instead of _`<`other client`>`_? ##
 
-Potato rivals most other clients in terms of [features](Features.md), runs on Windows, Linux and MacOS X, is totally free (unless you're feeling generous _\*nudge nudge wink wink\*_), and is one of only a handful of MUSH clients which is still being updated.
+Potato rivals most other clients in terms of [features](Features), runs on Windows, Linux and MacOS X, is totally free (unless you're feeling generous _\*nudge nudge wink wink\*_), and is one of only a handful of MUSH clients which is still being updated.
 
 ## Why doesn't Potato work on my favourite MUD? ##
 
@@ -42,7 +42,7 @@ I have recently found out that Potato doesn't always work nicely on MUDs, which 
 
 ## Help! ##
 
-If you have any problems, questions, etc, that aren't covered here or elsewhere in the helpfiles, [get in touch](ContactMe.md) and I shall endeavour to do what I can.
+If you have any problems, questions, etc, that aren't covered here or elsewhere in the helpfiles, [get in touch](ContactMe) and I shall endeavour to do what I can.
 
 ## Why is this FAQ so dull? Why no nudity!? ##
 
