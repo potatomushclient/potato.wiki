@@ -11,7 +11,7 @@ It has all the standard [features](Features) you'd expect in a MU\* client and m
     * 256 XTerm Colours
     * [FANSI support](http://www.fansi.org)
   * [Logging](Logging)
-  * [Upload a file](UploadFile) to the MU*, useful for code
+  * [Upload a file](UploadFile) to the MU\*, useful for code
   * [Events](Events) which allow you to highlight certain lines, omit them from logs, display them in [Spawn Windows](Spawns), and more
   * Full Unicode support
   * Telnet support

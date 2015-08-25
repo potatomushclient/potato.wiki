@@ -1,4 +1,4 @@
-  * [Welcome to Potato](WelcomeToPotato)
+  * [Welcome to Potato](Home)
     * [What are MUSHes/MUDs/MU\*s?](WhatAreMUs)
     * [Potato's Features](Features)
     * [Contact Me](ContactMe)
