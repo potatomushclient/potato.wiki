@@ -1,8 +1,8 @@
 # Welcome to Potato! #
 
-**Potato** is a Graphical MU`*` Client for Windows and Linux written in Tcl/Tk 8.5.
+**Potato** is a Graphical MU\* Client for Windows and Linux written in Tcl/Tk 8.5.
 
-It has all the standard [features](Features.md) you'd expect in a MU`*` client and much more, including
+It has all the standard [features](Features) you'd expect in a MU\* client and much more, including
   * An unlimited number of [customized worlds](AddressBook.md)
   * Runs the same on Windows and Linux
   * Configurable colors, including
@@ -11,7 +11,7 @@ It has all the standard [features](Features.md) you'd expect in a MU`*` client a
     * 256 XTerm Colours
     * [FANSI support](http://www.fansi.org)
   * [Logging](Logging.md)
-  * [Upload a file](UploadFile.md) to the MU`*`, useful for code
+  * [Upload a file](UploadFile.md) to the MU*, useful for code
   * [Events](Events.md) which allow you to highlight certain lines, omit them from logs, display them in [Spawn Windows](Spawns.md), and more
   * Full Unicode support
   * Telnet support
