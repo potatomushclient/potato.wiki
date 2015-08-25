@@ -7,7 +7,7 @@ Potato MU\* Client was written by Mike Griffiths (mike@keyboardzombie.com). Base
   * Potato uses the Winico extension on MS Windows to display an icon in the system tray.
   * The Font Selection dialog (used with Tk 8.5) is based heavily on code written by (a different) Keith Vetter, and is available from http://wiki.tcl.tk/16074. Tk 8.6 provides a native dialog.
   * Potato on Linux debugged and tested by Cheetah@M\*U\*S\*H.
-  * !MacOS X builds provided by Yuriko@M\*U\*S\*H.
+  * MacOS X builds provided by Yuriko@M\*U\*S\*H.
 
 Special thanks to Evelyn K. Vides for help and support, bug finding, and much much more. Eve also designed the Potato logo.
 
