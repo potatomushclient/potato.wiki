@@ -56,5 +56,3 @@
     * [Version 2.0.0b3](200b3)
     * [Version 2.0.0b2](200b2)
     * [Version 2.0.0b1](200b1)
-
-[All Wiki Pages](http://code.google.com/p/potatomushclient/w/list)
