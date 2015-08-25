@@ -2,7 +2,7 @@
 
 The **ANSI, Colours and Fonts** page of the Display World Configuration can be used to alter way output for a world is displayed. The current interface for doing so is likely to change soon, to make it easier to use.
 
-The top of the page contains a mock-up of the output and input windows for the MU\*, displaying the correct fonts and background/foreground colours. The Output window also displays the ANSI colours for **N\*ormal,**R\*ed, **G\*reen,**Bl\*ue, **C\*yan,**M\*agenta, **Y\*ellow, Black (**Bk**) and**W\*hite, and the same colours highlighted, along with the **Sys\*tem message colour, the**Echo**input colour, and the URL/**Link**colour. To edit the foreground colours, click the text. To edit the background colours, click an area of the background. A Colour Selection dialog will be displayed, letting you select a new colour.**
+The top of the page contains a mock-up of the output and input windows for the MU\*, displaying the correct fonts and background/foreground colours. The Output window also displays the ANSI colours for **N**ormal, **R**ed, **G**reen, **Bl**ue, **C**yan, **M**agenta, **Y**ellow, Black (**Bk**) and **W**hite, and the same colours highlighted, along with the **Sys**tem message colour, the **Echo** input colour, and the URL/**Link** colour. To edit the foreground colours, click the text. To edit the background colours, click an area of the background. A Colour Selection dialog will be displayed, letting you select a new colour.
 
 Below that are two buttons, which allow you to **Change Output Font** and **Change Input Font**. Each button opens a Font Selection dialog. There are also checkbuttons to control whether ANSI Colours are displayed at all, and whether ANSI Underline and ANSI Flash are displayed.
 
