@@ -1,6 +1,6 @@
 # Mail Window #
 
-Potato provides a graphical Mail Window, where you can compose in-game mail without taking up an input window. The mail window knows about a number of common MU`*` mail system formats, including:
+Potato provides a graphical Mail Window, where you can compose in-game mail without taking up an input window. The mail window knows about a number of common MU\* mail system formats, including:
 
   * **MUSH @mail** - @mail %to%=%subject%/%body%
   * **MUX @mail** - @mail %to%=%subject% ;; -%body% ;; --
@@ -18,4 +18,4 @@ You can also use a Custom mail format. The following keywords are replaced autom
 
 The string ";;" (two semi-colons) separates commands.
 
-![http://potatomushclient.googlecode.com/svn/wiki/MailWindow.gif](http://potatomushclient.googlecode.com/svn/wiki/MailWindow.gif)
+![https://github.com/talvo/potato/wiki/MailWindow.gif](https://github.com/talvo/potato/wiki/MailWindow.gif)

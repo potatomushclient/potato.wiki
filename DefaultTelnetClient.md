@@ -20,9 +20,9 @@ Tick the "Use DDE" box, and then set:
 
 Click OK, OK and then Close to close all the windows. Potato should now launch whenever a telnet:// link is opened and, if the program is already open, the address will open in the running copy.
 
-![http://potatomushclient.googlecode.com/svn/wiki/DefaultTelnetClientWinXP.gif](http://potatomushclient.googlecode.com/svn/wiki/DefaultTelnetClientWinXP.gif)
+![https://github.com/talvo/potato/wiki/DefaultTelnetClientWinXP.gif](https://github.com/talvo/potato/wiki/DefaultTelnetClientWinXP.gif)
 
 
 
 ## Other Operating Systems ##
-I don't know the procedure for doing this on other operating systems; if you know how to do it on other versions of Windows, or on any varieties of Linux, please [let me know](ContactMe.md) how (preferably with any relevant screenshots). Thanks!
+I don't know the procedure for doing this on other operating systems; if you know how to do it on other versions of Windows, or on any varieties of Linux, please [let me know](ContactMe) how (preferably with any relevant screenshots). Thanks!

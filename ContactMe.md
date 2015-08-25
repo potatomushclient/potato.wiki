@@ -8,4 +8,4 @@ Potato is completely free, but if you've found it useful and would like to make 
 
 -- _Mike_
 
-![http://potatomushclient.googlecode.com/svn/wiki/mike.gif](http://potatomushclient.googlecode.com/svn/wiki/mike.gif)
+![https://github.com/talvo/potato/wiki/mike.gif](https://github.com/talvo/potato/wiki/mike.gif)

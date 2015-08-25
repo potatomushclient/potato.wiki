@@ -1,13 +1,13 @@
 # /at #
 
-The `/at` [/command](SlashCommands.md) lets you run [/commands](SlashCommands.md) or send text to the MU`*` at a scheduled time. The syntax is:
+The `/at` [/command](SlashCommands) lets you run [/commands](SlashCommands) or send text to the MU\* at a scheduled time. The syntax is:
 
 ```
 /at <when>=<action>
 /cancelat <id>
 ```
 
-The `<when>` argument tells Potato exactly when to send the text, and is quite versatile. `<action>` is the text to send to the MU`*`, and is parsed for [/commands](SlashCommands.md) in the same way as input typed directly into the client.
+The `<when>` argument tells Potato exactly when to send the text, and is quite versatile. `<action>` is the text to send to the MU\*, and is parsed for [/commands](SlashCommands) in the same way as input typed directly into the client.
 
 `<when>` can be given in any of the following formats:
 

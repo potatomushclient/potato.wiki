@@ -2,13 +2,13 @@
 
 The following commands are available from the File menu:
 
-  * [Address Book](AddressBook.md)
-  * [Connect To...](Connecting.md)
-  * [Manage Auto-Connects](AutoConnects.md)
+  * [Address Book](AddressBook)
+  * [Connect To...](Connecting)
+  * [Manage Auto-Connects](AutoConnects)
   * Reconnect
   * Disconnect
   * Close Connection
   * Reconnect All
   * Show Connection Stats
-  * [Show MSSP Info](MSSP.md)
+  * [Show MSSP Info](MSSP)
   * Exit

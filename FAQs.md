@@ -12,15 +12,15 @@ See previous question.
 
 ## I found a bug! ##
 
-Please [file a ticket](https://code.google.com/p/potatomushclient/issues/list) on the online Issue Tracker, if there isn't one up for the bug already.
+Please [file a ticket](https://github.com/talvo/potato/issues) on the online Issue Tracker, if there isn't one up for the bug already.
 
 ## Will you ever add _`<`desired feature`>`_? ##
 
-Maybe! Feel free to [discuss it](ContactMe.md) with me and/or put up a ticket.
+Maybe! Feel free to [discuss it](ContactMe.md) with me and/or put up a [ticket](https://github.com/talvo/potato/issues).
 
 ## Potato is awesome! And free! Can I contribute in some way? ##
 
-Yes; thank you! I gratefully accept [donations](http://www.keyboardzombie.com/donate) of anything which can be traded for food, and also have a few wishlists at various places.
+Yes; thank you! I gratefully accept [donations](http://www.potatomushclient.com/contact/donate) of anything which can be traded for food, and also have [a few wishlists](http://www.keyboardzombie.com/donate) at various places.
 
 _Note:_ Unfortunately, I'm no longer able to accept your first-born son. There's far too much paperwork involved, and quite a mess if you forget to put air-holes in the box before mailing him. Sorry.
 
@@ -34,7 +34,7 @@ Don't be absurd; everyone knows peanuts wear top hats and monocles, not baseball
 
 ## Why should I use _Potato_ instead of _`<`other client`>`_? ##
 
-Potato rivals most other clients in terms of [features](Features.md), runs on Windows, Linux and MacOS X, is totally free (unless you're feeling generous _`*`nudge nudge wink wink`*`_), and is one of only a handful of MUSH clients which is still being updated.
+Potato rivals most other clients in terms of [features](Features.md), runs on Windows, Linux and MacOS X, is totally free (unless you're feeling generous _\*nudge nudge wink wink\*_), and is one of only a handful of MUSH clients which is still being updated.
 
 ## Why doesn't Potato work on my favourite MUD? ##
 
@@ -46,9 +46,9 @@ If you have any problems, questions, etc, that aren't covered here or elsewhere 
 
 ## Why is this FAQ so dull? Why no nudity!? ##
 
-Although Kitai did try and convince me to add more pizzazz`*` (his words, not mine), I had to decide against it in the end. Sorry, Kitai. Besides, if you've read this far, you're probably interested enough in Potato that I don't need to lure you in with nekkid pictures, anyway.
+Although Kitai did try and convince me to add more pizzazz\* (his words, not mine), I had to decide against it in the end. Sorry, Kitai. Besides, if you've read this far, you're probably interested enough in Potato that I don't need to lure you in with nekkid pictures, anyway.
 
-(`*` If enough people request it, though, I will add more pizza. A link to the petition will follow shortly.)
+(\* If enough people request it, though, I will add more pizza. A link to the petition will follow shortly.)
 
 ## Why is this FAQ so short? ##
 

@@ -1,6 +1,6 @@
 # Logging #
 
-Potato allows you to log the text received from a MU`*` to a file. The log can include output already received, and can be left open for messages received in the future.
+Potato allows you to log the text received from a MU\* to a file. The log can include output already received, and can be left open for messages received in the future.
 
 It's also possible to log in HTML, which preserves formatting and colours. HTML logs cannot currently be left open.
 
@@ -9,11 +9,11 @@ There are two ways to start a log.
 ## The Log Window ##
 You can open the Log Window by selecting **Logging** → **Show Log Window**. From here you can select the desired options for the log, and choose a file to log to.
 
-![http://potatomushclient.googlecode.com/svn/wiki/Logging.gif](http://potatomushclient.googlecode.com/svn/wiki/Logging.gif)
+![https://github.com/talvo/potato/wiki/Logging.gif](https://github.com/talvo/potato/wiki/Logging.gif)
 
 ## /log ##
 
-The `/log` [/command](SlashCommands.md) allows you to start or stop logging, and can be used from the input window, via [Events](Events.md) or [Auto-Sends](ConfigureWorldsAutoSends.md), or anywhere else [/commands](SlashCommands.md) can be used.
+The `/log` [/command](SlashCommands) allows you to start or stop logging, and can be used from the input window, via [Events](Events) or [Auto-Sends](ConfigureWorldsAutoSends), or anywhere else [/commands](SlashCommands) can be used.
 
 The syntax for `/log` is:
   * Show the log window

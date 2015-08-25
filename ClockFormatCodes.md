@@ -1,6 +1,6 @@
 # Clock Format Codes #
 
-The following format codes are available for the [Clock Format](ConfigurePotato.md), for [log file names](Logging.md), and the [/time](SlashCommands.md) command:
+The following format codes are available for the [Clock Format](ConfigurePotato), for [log file names](Logging), and the [/time](SlashCommands) command:
 
   * `%%` - A literal `%`
   * `%a` - Abbreviated weekday (Mon, Tue, etc)

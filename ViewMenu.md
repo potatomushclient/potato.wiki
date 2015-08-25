@@ -2,7 +2,7 @@
 
 The following commands are available from the View menu:
 
-  * [Show Two Input Windows?](TwoInputWindows.md)
+  * [Show Two Input Windows?](TwoInputWindows)
 
 The rest of the View menu differs depending on which skin you're using. The default skin has the following options:
 
@@ -11,4 +11,4 @@ The rest of the View menu differs depending on which skin you're using. The defa
   * Show Status Bar?
   * Spawns...
   * Show Toolbar Labels?
-  * [Debug Packets](PacketDebugger.md)
+  * [Debug Packets](PacketDebugger)

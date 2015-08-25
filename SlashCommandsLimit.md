@@ -1,6 +1,6 @@
 # /limit #
 
-The `/limit` [/command](SlashCommands.md) allows you to filter the text received from the MU`*` in various ways. The syntax is:
+The `/limit` [/command](SlashCommands) allows you to filter the text received from the MU\* in various ways. The syntax is:
 
 ```
 /limit
@@ -21,7 +21,7 @@ Valid options are:
   * `-mglob`  -  Alias for `-glob`
   * `-mregexp`  -  Alias for `-regexp`
   * `-wildcard`  -  Alias for `glob`
-  * `-spawn <spawn>` - Instead of filtering the output, copy all matching lines to a new spawn window, `<spawn>`. The spawn window must not already exist, and currently `<spawn>` cannot contain spaces. (Note that this will not spawn text received later which matches the `<pattern>`; if you wish to do that, you must add an [event](Events.md).
+  * `-spawn <spawn>` - Instead of filtering the output, copy all matching lines to a new spawn window, `<spawn>`. The spawn window must not already exist, and currently `<spawn>` cannot contain spaces. (Note that this will not spawn text received later which matches the `<pattern>`; if you wish to do that, you must add an [event](Events).
   * `--`  -  Marks the end of the options. Only necessary if `<pattern>` starts with a `-`.
 
 For extra compatability with TinyFugue, the `-a` option will be ignored.

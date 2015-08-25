@@ -1,12 +1,12 @@
 # Running Potato from Source #
 
-The simplest way to run Potato is using a [binary](Downloads.md), which contains the Potato source and a Tcl interpreter in a single file. However, if you don't wish to do this (either because a binay is not available for your platform, because you already have Tcl installed on your system, or because you wish to make changes to the source), you can run Potato from source. There are three ways to do this:
+The simplest way to run Potato is using a [binary](Downloads), which contains the Potato source and a Tcl interpreter in a single file. However, if you don't wish to do this (either because a binay is not available for your platform, because you already have Tcl installed on your system, or because you wish to make changes to the source), you can run Potato from source. There are three ways to do this:
 
-  * Download the [source code](http://code.google.com/p/potatomushclient/downloads/list?can=3&q=Type%3ASource+&colspec=Filename+Summary+Uploaded+Size+DownloadCount+Type)
+  * Download the [source code](Downloads)
   * Clone from GIT
-  * Download the [Starkit](Downloads#Source.md), a single-file archive of the Potato source code. Not suitable if you want to modify the Potato code!
+  * Download the [Starkit](Downloads), a single-file archive of the Potato source code. Not suitable if you want to modify the Potato code!
 
-All of these methods require that you have [Tcl installed](GettingTcl.md).
+All of these methods require that you have [Tcl installed](GettingTcl).
 
 
 ---
@@ -16,10 +16,10 @@ All of these methods require that you have [Tcl installed](GettingTcl.md).
 
 ## Windows ##
 ### Source ###
-Extract the Potato.zip file into your C:\ drive - it contains a folder called potato.vfs. Download the [TclKit](GettingTcl.md) into the potato.vfs directory, and then drag-and-drop the file "main.tcl" onto the TclKit.exe to run.
+Extract the Potato.zip file into your C:\ drive - it contains a folder called potato.vfs. Download the [TclKit](GettingTcl) into the potato.vfs directory, and then drag-and-drop the file "main.tcl" onto the TclKit.exe to run.
 
 ### Starkit ###
-If you're using a Starkit, make a folder (for instance, **C:\Potato**) and place the [Potato Starkit](Downloads#Source.md) in it. Download the [TclKit](GettingTcl.md) into the same directory, and drag-and-drop the Potato.kit file onto the TclKit.exe to run.
+If you're using a Starkit, make a folder (for instance, **C:\Potato**) and place the [Potato Starkit](Downloads#Source) in it. Download the [TclKit](GettingTcl) into the same directory, and drag-and-drop the Potato.kit file onto the TclKit.exe to run.
 
 ### GIT ###
 Check out the potato.vfs folder from GIT. If you're using a command-line GIT client, the command is
@@ -27,11 +27,11 @@ Check out the potato.vfs folder from GIT. If you're using a command-line GIT cli
 git clone https://github.com/talvo/potato.git potato
 ```
 
-Install [Tcl](GettingTcl.md), and then double-click the file "main.tcl" to run.
+Install [Tcl](GettingTcl), and then double-click the file "main.tcl" to run.
 
 ## Linux and MacOS X ##
 ### Source ###
-[Install Tcl and Tk](GettingTcl.md) if you haven't yet, extract the potato.tar.gz file into the directory of your choice drive - it contains a folder called potato.vfs. cd into the potato.vfs directory, then run main.tcl to start.
+[Install Tcl and Tk](GettingTcl) if you haven't yet, extract the potato.tar.gz file into the directory of your choice drive - it contains a folder called potato.vfs. cd into the potato.vfs directory, then run main.tcl to start.
 ```
 tar zxf potato*.tar.gz
 cd potato.vfs

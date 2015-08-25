@@ -2,8 +2,8 @@
 
 The following commands are available from the Edit menu:
 
-  * [Check Spelling](SpellChecking.md)
-  * [Configure Prefixes/Auto-Say](Prefixes.md)
+  * [Check Spelling](SpellChecking)
+  * [Configure Prefixes/Auto-Say](Prefixes)
   * Convert...
     * Returns to `%r`
     * Spaces to `%b`

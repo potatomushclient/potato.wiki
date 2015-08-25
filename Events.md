@@ -1,10 +1,10 @@
 # Events #
 
-Events allow you to perform actions when text matching a pattern is received. You can do numerous things - change the colour of the text, omit it from the display or from log files, or spawn it to a separate window. You can also send text back to the MU`*` (including running [/commands](SlashCommands.md) or [Macros](Macros.md)), or place a string of text in the input window.
+Events allow you to perform actions when text matching a pattern is received. You can do numerous things - change the colour of the text, omit it from the display or from log files, or spawn it to a separate window. You can also send text back to the MU\* (including running [/commands](SlashCommands) or [Macros](Macros)), or place a string of text in the input window.
 
 Each world has its own set of Events, and there are also Global Events which are matched after World Events. They can be configured via the **Options...** menu, by selecting either **Configure Events** or **Global Events**.
 
-![http://potatomushclient.googlecode.com/svn/wiki/Events.gif](http://potatomushclient.googlecode.com/svn/wiki/Events.gif)
+![https://github.com/talvo/potato/wiki/Events.gif](https://github.com/talvo/potato/wiki/Events.gif)
 
 The fields are:
   * **Pattern**: The pattern to match.
@@ -28,20 +28,20 @@ The fields are:
     * To: The name of the spawn window to use.
   * **Replace?**: Should we replace the matching portion(s) of the text?
     * With: Text to replace the matching portion(s) of the text with
-  * **Send**: Text to send to the MU`*`. Multiple lines can be entered, and will be sent separately. Can include [/commands](SlashCommands.md).
+  * **Send**: Text to send to the MU\*. Multiple lines can be entered, and will be sent separately. Can include [/commands](SlashCommands).
   * **Input**: Enter text to place into an input window, and select which input window to use. Can be "One" for the top input, "Two" for the bottom, or "Focus" for the one which currently has focus.
 
-You can run [/commands](SlashCommands.md) in the Spawn, Replace, Send and Input fields; Potato will use the result of the command as the value for that field. Just wrap the value in `[`square brackets`]` - see below for examples.
+You can run [/commands](SlashCommands) in the Spawn, Replace, Send and Input fields; Potato will use the result of the command as the value for that field. Just wrap the value in `[`square brackets`]` - see below for examples.
 
-For wildcard patterns, the first ten wildcards (`*` for 0 or more chars, ? for exactly one char) are captured into the [variables](Variables.md) 0 - 9, which can be accessed in the Spawn, Replace, Send Input fields with the [/get](SlashCommands.md) command. For regexp patterns, the first 10 subexpressions (in parenthesis) are captured into the variables.
+For wildcard patterns, the first ten wildcards (\* for 0 or more chars, ? for exactly one char) are captured into the [variables](Variables) 0 - 9, which can be accessed in the Spawn, Replace, Send Input fields with the [/get](SlashCommands) command. For regexp patterns, the first 10 subexpressions (in parenthesis) are captured into the variables.
 
 Some common examples are:
-  * [Spawning Channel text](#Spawn_Channels.md)
-  * [Add Timestamps to Chat Messages](#Timestamp_Channels.md)
-  * [Spawning Pages](#Spawn_Pages.md)
-  * [Omitting OOC speech from logs](#Omit_OOC_Speech_From_Logs.md)
-  * [Recolouring Puppet output](#Recolour_Puppets.md)
-  * [Automatically greeting new players](#Newbie_Greeter.md)
+  * [Spawning Channel text](#Spawn_Channels)
+  * [Add Timestamps to Chat Messages](#Timestamp_Channels)
+  * [Spawning Pages](#Spawn_Pages)
+  * [Omitting OOC speech from logs](#Omit_OOC_Speech_From_Logs)
+  * [Recolouring Puppet output](#Recolour_Puppets)
+  * [Automatically greeting new players](#Newbie_Greeter)
 
 For all of these examples, "Enabled" is ticked and "Continue" is not. Nothing else is selected, unless otherwise stated.
 

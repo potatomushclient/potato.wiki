@@ -1,6 +1,6 @@
 # /commands #
 
-A "/command" is a special command you can type into the input box (or anywhere else that sends text to the MU`*`, like [Auto-Sends](ConfigureWorldsAutoSends.md)), as well as a few other places like [Event fields](Events.md). Rather than being sent to the MU`*`, the command will be executed by Potato. (If you want to send something to the game beginning with a /, use two, like "//foo".)
+A "/command" is a special command you can type into the input box (or anywhere else that sends text to the MU\*, like [Auto-Sends](ConfigureWorldsAutoSends.md)), as well as a few other places like [Event fields](Events.md). Rather than being sent to the MU\*, the command will be executed by Potato. (If you want to send something to the game beginning with a /, use two, like "//foo".)
 
 Some /commands return a value, and /commands can be nested in each other, using the syntax
 ```
@@ -12,7 +12,7 @@ The following is a list of available commands, with terse descriptions:
 
   * `/addspawn <spawn>` - Start spawning all output for this connection (regardless of events) to the specified spawn window.
   * `/all <string>` - Send `<string>` to all open connections.
-  * `/at <time>=<command>` - At `<time>`, send the command `<command>` to the MU`*`. See detailed help for [/at](SlashCommandsAt.md) for more information. Returns a unique ID that can be used with `/cancelat` to cancel it later.
+  * `/at <time>=<command>` - At `<time>`, send the command `<command>` to the MU\*. See detailed help for [/at](SlashCommandsAt.md) for more information. Returns a unique ID that can be used with `/cancelat` to cancel it later.
   * `/cancelat <id>` - Cancel the specified [/at](SlashCommandsAt.md).
   * `/close` - Close the current connection.
   * `/cls [<conn>[.<window>]]` - Clear the screen for the specified connection, or the current connection if one isn't given. If a `<window>` is given, it clears that spawn window instead.
@@ -64,7 +64,7 @@ Set a macro to run in 25 minutes, saving the timer ID in a variable so it can be
 /set my_timer=[/at 25 minutes=/runmacro mymacro]
 ```
 
-Send text to the MU`*`, including the value of some variables:
+Send text to the MU\*, including the value of some variables:
 ```
 /send say I am connected to [/get _name] as [/get _char]
 ```
