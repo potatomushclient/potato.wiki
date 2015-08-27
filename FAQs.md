@@ -6,7 +6,7 @@ There are a few questions which, since I first released Potato way back when, I'
 
 I honestly have no idea - I didn't name it. The very first version of Potato was written by someone I once knew on a MUSH; I started learning Tcl/Tk so I could play with it, and ended up spending several years and much of my sanity re-writing it from scratch a few times and adding a lot more features. The name was retained for posterity.
 
-## Why did you write it in Tcl? Why not _`<`my favourite language`>`_? ##
+## Why did you write it in Tcl? Why not _\<my favourite language\>_? ##
 
 See previous question.
 
@@ -14,7 +14,7 @@ See previous question.
 
 Please [file a ticket](https://github.com/talvo/potato/issues) on the online Issue Tracker, if there isn't one up for the bug already.
 
-## Will you ever add _`<`desired feature`>`_? ##
+## Will you ever add _\<desired feature\>_? ##
 
 Maybe! Feel free to [discuss it](ContactMe) with me and/or put up a [ticket](https://github.com/talvo/potato/issues).
 
@@ -32,7 +32,7 @@ Yes! Some scripting can be achieved via the [/commands](SlashCommands); anything
 
 Don't be absurd; everyone knows peanuts wear top hats and monocles, not baseball caps.
 
-## Why should I use _Potato_ instead of _`<`other client`>`_? ##
+## Why should I use _Potato_ instead of _\<other client\>_? ##
 
 Potato rivals most other clients in terms of [features](Features), runs on Windows, Linux and MacOS X, is totally free (unless you're feeling generous _\*nudge nudge wink wink\*_), and is one of only a handful of MUSH clients which is still being updated.
 
