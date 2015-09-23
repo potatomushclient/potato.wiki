@@ -40,6 +40,12 @@ Potato rivals most other clients in terms of [features](Features), runs on Windo
 
 I have recently found out that Potato doesn't always work nicely on MUDs, which do things a little differently to MUSHes. This should be resolved in the next release or two, though - sorry for the inconvenience!
 
+## Why does Potato jump to the front when there's activity? ##
+
+If you're on Windows, you might need to install the Microsoft Visual C++ 2010 Redistribuable, currently [available here](http://www.microsoft.com/en-us/download/details.aspx?id=26999) (though Microsoft have a habit of changing their URLs; if it stops working, please let me know!). If you use a 64bit version of Potato, grab the x64 version, otherwise the x86. (Many thanks to Anixy for her patience in tracking down the exact cause and the file needed.)
+
+If you're on Linux, there are a number of possibilities, a little too complex for an FAQ; [drop me a message](ContactMe) or open a ticket and I'll try and help debug it.
+
 ## Help! ##
 
 If you have any problems, questions, etc, that aren't covered here or elsewhere in the helpfiles, [get in touch](ContactMe) and I shall endeavour to do what I can.
