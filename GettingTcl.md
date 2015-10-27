@@ -23,3 +23,10 @@ emerge tcl tk
 # Optionally for ssl support:
 emerge dev-tcltk/tls
 ```
+
+Fedora:
+```
+dnf install tcl tk
+dnf install tcl-devel tk-devel
+dnf install tcltls
+```
