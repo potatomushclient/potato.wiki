@@ -62,5 +62,5 @@ git clone https://github.com/talvo/potato.wiki.git potato/potato.vfs/lib/help
 ```
 Then, to launch Potato, `cd` into potato/potato.vfs and use
 ```
-./main.tcl
+./main.tcl &
 ```
