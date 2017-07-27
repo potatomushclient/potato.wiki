@@ -41,6 +41,8 @@
     * [Macros](Macros)
   * [Make Potato the Default Telnet Client](DefaultTelnetClient)
   * [Version Change History](PastVersions)
+    * [Version 2.0.0b19](200b19)
+    * [Version 2.0.0b18](200b18)
     * [Version 2.0.0b17](200b17)
     * [Version 2.0.0b16](200b16)
     * [Version 2.0.0b15](200b15)
