@@ -14,6 +14,3 @@ Linux binaries are no longer provided, as they actually proved more troublesome 
 As of version 2.0.0b12, a MacOS X .dmg binary is available. These binaries are provided by Yuriko.
 
 You can also run Potato on the Mac [from GIT, a Starkit or the source](RunFromSource).
-
-## Old Versions ##
-Very old versions of Potato can be found on the old [Google Code site](http://code.google.com/p/potatomushclient/downloads/list).

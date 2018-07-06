@@ -56,3 +56,14 @@ Potato's translation files are in the directory `potato.vfs/lib/i18n`. However, 
   * On Linux, it should be created in `~/.potato/`
 
 You will need to restart Potato for the new file to be noticed.
+
+## Translating Helpfiles ##
+The helpfiles for Potato can also be translated. The helpfiles are Github Wiki pages, stored in Markdown format. If you downloaded Potato's source, the helpfiles are stored in the `potato.vfs/lib/help` directory. If you're checking out Potato from Github, you need to clone the Wiki yourself, as directed in [Running Potato from Source](RunFromSource).
+
+The English versions of the helpfiles are called `SomeHelpfile.md`. To translate these, simply copy the file to `SomeHelpfile.lang.md` (for example, for German, it may be `SomeHelpfile.de_de.md`) and then translate the contents. Do *not* translate the filename - these must always be in English, or Potato won't be able to find the page. Likewise, the names of pages in links must always be in English. To translate the link text in a helpfile, use the syntax:
+
+```
+[Translated Link](SomeHelpfile)
+```
+
+This preserves the English page name (SomeHelpfile) so Potato can find it, but lets you display custom text ("Translated Link") in the correct language.
