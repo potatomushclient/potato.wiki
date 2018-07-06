@@ -2,7 +2,7 @@
 
 If you're interested in translating Potato into another language, or would like to update an existing translation, please [contact me](ContactMe) and let me know which language (just in case someone else is already working on a translation in that language, to avoid duplicated efforts).
 
-When you're ready to start, download the [Translation Template file](http://potatomushclient.googlecode.com/svn/trunk/potato.vfs/tools/potato-template.txt) from the Potato GIT repo.
+When you're ready to start, download the [Translation Template file](https://github.com/potatomushclient/potato/blob/master/potato.vfs/tools/potato-template.txt) from the Potato GIT repo.
 ## File Format ##
 
 The template file is in the format:
